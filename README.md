@@ -46,7 +46,7 @@ the notebook. This README summarises the answers and results.
 | Qiskit Aer | 0.18.4 | shot-based simulation |
 | PennyLane | 0.45.1 | devices, QNodes, Bell state |
 | NumPy | 2.4.6 | state analysis, comparisons |
-| Matplotlib, ipywidgets, sympy, pylatexenc | | plots, interactive sliders, LaTeX statevectors, circuit drawings |
+| Matplotlib, Plotly, ipywidgets, sympy, pylatexenc, kaleido | | plots, Session 1 Bloch explorer, sliders, LaTeX statevectors, circuit drawings, PNG export |
 
 ## How to run
 
@@ -153,17 +153,29 @@ is the relative phase (rotation about $z$).
 
 ![Basis states](images/task3_basis_states.png)
 
-The Session 1 interactive notebook wasn't in my files, so I rebuilt it with
-`ipywidgets` sliders for θ and φ. These are the states I explored:
+I explored states with the **Session 1 interactive Bloch Sphere Explorer** (Program 4:
+a Plotly sphere with θ and φ sliders), which is included in the notebook. The sliders
+move in 0.05 rad steps, so I put the exact angles through the explorer's own functions
+to record clean values:
 
-| State | θ | φ | x | y | z | P(0) | P(1) |
-|---|---|---|---|---|---|---|---|
-| A | 60° | 0° | 0.866 | 0.000 | 0.500 | 0.750 | 0.250 |
-| B ($\lvert{+i}\rangle$) | 90° | 90° | 0.000 | 1.000 | 0.000 | 0.500 | 0.500 |
-| C | 120° | 225° | −0.612 | −0.612 | −0.500 | 0.250 | 0.750 |
-| D (Task 2 state) | 109.47° | 0° | 0.943 | 0.000 | −0.333 | 0.333 | 0.667 |
+| State | θ (rad) | θ | φ (rad) | φ | x | y | z | P(0) | P(1) |
+|---|---|---|---|---|---|---|---|---|---|
+| A | 1.047 | 60° | 0.000 | 0° | 0.866 | 0.000 | 0.500 | 0.750 | 0.250 |
+| B ($\lvert{+i}\rangle$) | 1.571 | 90° | 1.571 | 90° | 0.000 | 1.000 | 0.000 | 0.500 | 0.500 |
+| C | 2.094 | 120° | 3.927 | 225° | −0.612 | −0.612 | −0.500 | 0.250 | 0.750 |
+| D (Task 2 state) | 1.911 | 109.47° | 0.000 | 0° | 0.943 | 0.000 | −0.333 | 0.333 | 0.667 |
 
-![Explored states](images/task3_explored_states.png)
+Screenshots from the explorer (the camera is turned so each arrow is seen from the side):
+
+| | |
+|---|---|
+| ![State A](images/task3_explorer_state_A.png) | ![State B](images/task3_explorer_state_B.png) |
+| ![State C](images/task3_explorer_state_C.png) | ![State D](images/task3_explorer_state_D.png) |
+
+A leans towards $|0\rangle$, so it's mostly 0. B is on the equator at $+y$: 50/50 like
+$|+\rangle$, but a different state. C is below the equator, so $|1\rangle$ is more likely,
+and it sits in the −x/−y quadrant because φ = 225°. D is the Task 2 state at $z = -1/3$.
+In every case $P(0) = (1+z)/2$.
 
 **Relative phase.** At θ = 90°, sweeping φ moves the state around the equator
 ($|+\rangle \to |{+i}\rangle \to |-\rangle \to |{-i}\rangle$). The Z-basis probabilities

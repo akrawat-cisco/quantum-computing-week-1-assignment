@@ -7,3 +7,5 @@ pylatexenc
 sympy
 ipywidgets
 jupyter
+plotly
+kaleido
