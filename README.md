@@ -3,7 +3,7 @@
 **Quantum Computing with Qiskit: From Fundamentals to Quantum Algorithms (QuantumX)**
 Week 1 – Quantum Computing Fundamentals and Programming (Sessions 1 & 2)
 
-**Participant:** _[Your Name]_ · GitHub: [akrawat-cisco](https://github.com/akrawat-cisco)
+**Participant:** Akash · GitHub: [akrawat-cisco](https://github.com/akrawat-cisco)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akrawat-cisco/quantum-computing-week-1-assignment/blob/main/Week1_Quantum_Fundamentals.ipynb)
 
